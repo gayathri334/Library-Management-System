@@ -1,0 +1,3 @@
+CREATE DATABASE library_db;
+USE library_db;
+CREATE TABLE books(id INT AUTO_INCREMENT PRIMARY KEY,title VARCHAR(150),author VARCHAR(100),isbn VARCHAR(30),status VARCHAR(20));

@@ -1,0 +1,1 @@
+<!DOCTYPE html><html><body><h1>Library Management System</h1><a href='add_book.php'>Add Book</a></body></html>
